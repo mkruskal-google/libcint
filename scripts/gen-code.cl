@@ -407,7 +407,7 @@ iz = idx[2];~%")
   (format fout "extern CINTOptimizerFunction ~a_optimizer;
 extern CINTIntegralFunction ~a_cart;
 extern CINTIntegralFunction ~a_sph;
-extern CINTIntegralFunction ~a_spinor;~%~%" intname intname intname intname))
+extern CINTSpinorIntegralFunction ~a_spinor;~%~%" intname intname intname intname))
 
 ;!!! Be very cautious of the reverse order on i-operators and k operators!
 ;!!! When multiple tensor components (>= rank 2) provided by the operators
